@@ -1,0 +1,25 @@
+{
+Copy path
+name: "WaveTube"
+Copy path
+short_name: "WaveTube"
+Copy path
+start_url: "./"
+Copy path
+display: "standalone"
+Copy path
+background_color: "#0c0b0e"
+Copy path
+theme_color: "#0c0b0e"
+Copy path
+icons: [
+Copy path
+0: {
+Copy path
+src: "icons/icon.svg"
+Copy path
+sizes: "any"
+Copy path
+type: "image/svg+xml"
+Copy path
+purpose: "any maskable"
