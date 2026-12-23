@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head><script>window.__V0_SANDBOX_ID__="sb-1yarnkkmy53n";window.__V0_CHAT_ID__="fEvvkhERfNk";(function vS(){try{if(!/\bFirefox\//.test(navigator.userAgent)||"u"<typeof PerformanceNavigationTiming)return;let a=Object.getOwnPropertyDescriptor(PerformanceResourceTiming.prototype,"transferSize");if(!a||!a.get)return;let b=a.get;Object.defineProperty(PerformanceNavigationTiming.prototype,"transferSize",{configurable:!0,get(){let a=b.call(this);if(0!==a||"back_forward"===this.type)return a;let c=window.next,d=c&&"string"==typeof c.version?c.version:"",e=/^16\.2\.(\d+)/.exec(d);return e&&Number(e[1])>=7?1:a}})}catch{}})();window.__V0_SOURCE_MAP_FRAME_ROOT__="file:///vercel/share/v0-project/.next/dev/static";;(function vR(a){let b=Symbol.for("__next_dev_bridge_runtime_observer__"),c=window[b],d=a||{},e=d.messageType||"next-dev-bridge:runtime",f=d.readyMessageType||"next-dev-bridge:runtime-ready",g=d.resetMessageType||"next-dev-bridge:runtime-reset",h=d.targetOrigin||"*",i=!1!==d.isAppDirectory,j="string"==typeof d.sourceMapEndpoint&&d.sourceMapEndpoint?d.sourceMapEndpoint:"",k="string"==typeof d.sourceMapFrameRoot&&d.sourceMapFrameRoot?d.sourceMapFrameRoot.replace(/\/+$/,""):"";if(c)return void o(f,{existing:!0,href:window.location.href,windowId:c.windowId});let l=1,m=`${Date.now()}-${Math.random().toString(36).slice(2)}`,n={errors:[]};function o(a,b){window.parent!==window&&window.parent.postMessage({type:a,...b},h)}async function p(a){let b={...a,id:l++,isFatal:!1,severity:"recoverable",at:new Date().toISOString()};n.errors=[...n.errors,b],o(e,{event:{type:"runtime:error",error:b,errors:n.errors},state:n,href:window.location.href,windowId:m}),j&&(async function(a){var b,c;let d=(b=String(a.stack).split("\n").map(H).filter(Boolean),c=a.filename,b.map(a=>({...a,file:function(a,b){var c,d;if("string"!=typeof a||0===a.length)return;let e=D(a);if(e)return y(e);if(c=a,/^[a-zA-Z][a-zA-Z\d+.-]*:/.test(c))return a;if(b&&F(b)===F(a)){let a=D(b);return a?y(a):b}let f=a.startsWith("_next/")?`/${a}`:a;return f.startsWith("/_next/")?y(f):!(d=f).includes("/")&&d.endsWith(".js")&&(d.startsWith("_")||d.includes("._.")||d.startsWith("node_modules_")||d.startsWith("turbopack-"))?y(`/_next/static/chunks/${f}`):a}(a.file,c)})));return{message:a.message,stack:a.stack,frames:d,mappedFrames:d.length>0?await async function(a){let b=function(a){let b=[],c=new Set;for(let d of(x(b,c,a),[z,A,B])){let e=function(a,b){let c=!1,d=a.map(a=>{if("string"!=typeof a.file)return a;let d=b(a.file);return d&&d!==a.file?(c=!0,{...a,file:d}):a});return c?d:null}(a,d);e&&x(b,c,e)}return b}(a),c=null;for(let d of b){let b=await async function(a){try{let b=function(a){try{return new URL(a,window.location.href).origin!==window.location.origin}catch{return!1}}(j),c={body:JSON.stringify({frames:a,isServer:!1,isEdgeServer:!1,isAppDirectory:i,sourceOrigin:window.location.origin}),cache:"no-store",credentials:b?"omit":"same-origin",method:"POST",mode:b?"cors":"same-origin"};b||(c.headers={"content-type":"application/json"});let d=await fetch(j,{...c});if(!d.ok||204===d.status){let b=await d.text().catch(()=>"");return{mappedFrames:w(a,b||"No original stack frame response from Next dev server."),shouldTryNextVariant:!1}}let e=await d.json();if(!Array.isArray(e))return{mappedFrames:w(a,"Invalid original stack frame response from Next dev server."),shouldTryNextVariant:!1};return{mappedFrames:v(a,e),shouldTryNextVariant:!0}}catch(b){return{mappedFrames:w(a,b instanceof Error?b.message:String(b)),shouldTryNextVariant:!1}}}(d);if(function(a){for(let d of a){var b,c;let a=G(b=d)&&"fulfilled"===b.status&&G(b.value)&&G(b.value.originalStackFrame)?b.value.originalStackFrame:null;if(!a||!0===a.ignored)continue;let e="string"!=typeof(c=a.file)?"":c.trim();if(!(!e||function(a){let b=E(a);return/\/(?:_next\/static|\.next\/dev\/static)\/chunks\//.test(b)||b.includes("/next/dist/compiled/")}(e)))return!0}return!1}(b.mappedFrames))return v(a,b.mappedFrames);if(c=b.mappedFrames,!b.shouldTryNextVariant)break}return c??w(a,"No stack frames to map.")}(d):[]}})(b).then(a=>{n.errors.some(a=>a.id===b.id)&&(b.mapped=a,n.errors=n.errors.map(a=>a.id===b.id?b:a),o(e,{event:{type:"runtime:error",error:b,errors:n.errors},state:n,href:window.location.href,windowId:m}))}).catch(()=>{})}function q(){0!==n.errors.length&&(n.errors=[],o(e,{event:{type:"runtime:cleared",errors:[]},state:n,href:window.location.href,windowId:m}))}function r(a){var b,c,d,e,f;let g,h,i,j;p((g=u((b=a).error,b.message||"Uncaught error"),h=b.filename||void 0,i=I(b.lineno),j=I(b.colno),{source:"error",name:g.name,message:g.message,stack:g.stack||(c=g.message,d=h,e=i,f=j,d&&e&&f?`${c}
+    at <anonymous> (${d}:${e}:${f})`:""),filename:h,line:i,column:j}))}function s(a){let b;p({source:"unhandledrejection",name:(b=u(a.reason,"Unhandled promise rejection")).name,message:b.message,stack:b.stack})}function t(a){let b=a.data;b&&"object"==typeof b&&b.type===g&&q()}function u(a,b){return a instanceof Error?{name:a.name||"Error",message:a.message||b,stack:a.stack||""}:a&&"object"==typeof a?{name:"string"==typeof a.name?a.name:"Error",message:"string"==typeof a.message?a.message:function(a){try{return JSON.stringify(a)}catch{return""}}(a)||b,stack:"string"==typeof a.stack?a.stack:""}:{name:"Error",message:"string"==typeof a?a:null==a?b:String(a),stack:""}}function v(a,b){return a.map((a,c)=>b[c]||{status:"rejected",reason:"No original stack frame response for frame."})}function w(a,b){return a.map(()=>({status:"rejected",reason:b}))}function x(a,b,c){let d=JSON.stringify(c.map(a=>a.file));b.has(d)||(b.add(d),a.push(c))}function y(a){return k?`${k}/${a.replace(/^\/_next\/static\/?/,"")}`:a}function z(a){let b=C(a);return b?`.next/dev/static/${b.replace(/^\/_next\/static\/?/,"")}`:null}function A(a){let b=C(a);return b?b.replace(/^\/+/,""):null}function B(a){let b=C(a);if(!b)return null;try{return new URL(b,window.location.origin).href}catch{return null}}function C(a){var b,c;let d,e=E(a);if(e.startsWith("/_next/static/"))return e;let f=(c="/.next/dev/static/",-1===(d=(b=e).indexOf(c))?"":b.slice(d+c.length));return f?`/_next/static/${f}`:""}function D(a){if(a.startsWith("/_next/"))return a;if(a.startsWith("_next/"))return`/${a}`;try{let b=new URL(a);return b.pathname.startsWith("/_next/")?b.pathname:""}catch{return""}}function E(a){try{return new URL(a).pathname}catch{}return a.startsWith("/")?a:`/${a}`}function F(a){return a.split("?")[0].split(/[\\/]/).pop()||a}function G(a){return"object"==typeof a&&null!==a}function H(a){let b=a.trim();if(!b.startsWith("at "))return null;let c=b.slice(3),d="<anonymous>",e=c,f=c.indexOf("("),g=c.endsWith(")")?c.length-1:-1;-1!==f&&-1!==g&&g>f&&(d=c.slice(0,f).trim()||"<anonymous>",e=c.slice(f+1,g));let h=/^(.*):(\d+):(\d+)$/.exec(e);return h?{file:h[1],methodName:d,arguments:[],line1:Number(h[2]),column1:Number(h[3])}:null}function I(a){return"number"==typeof a&&Number.isFinite(a)&&a>0?a:void 0}window.addEventListener("error",r),window.addEventListener("unhandledrejection",s),window.addEventListener("message",t),window[b]={windowId:m,getSnapshot:()=>({errors:n.errors.slice()}),reset:q,stop:function(){window.removeEventListener("error",r),window.removeEventListener("unhandledrejection",s),window.removeEventListener("message",t),delete window[b]}},o(f,{existing:!1,href:window.location.href,windowId:m})})({"messageType":"next-dev-bridge:event","sourceMapEndpoint":"/_v0/next-dev-bridge-stack-frames","sourceMapFrameRoot":"file:///vercel/share/v0-project/.next/dev/static"});</script><script async src="/v0-runtime-dist.js"></script><style>nextjs-portal{display: none !important}</style>
+  <meta charset="UTF-8">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>WaveTube — музыка с YouTube</title>
+  <meta name="description" content="Музыкальный плеер для iPhone и компьютера на базе YouTube: очередь, избранное, прямые эфиры, горячие клавиши и таймер сна.">
+  <meta name="theme-color" content="#0c0b0e">
+  <meta name="color-scheme" content="dark">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="format-detection" content="telephone=no">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="WaveTube">
+  <link rel="manifest" href="/manifest.json">
+  <link rel="icon" href="/icons/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
+  <link rel="preconnect" href="https://www.youtube.com">
+  <link rel="preconnect" href="https://i.ytimg.com">
+  <link rel="stylesheet" href="/styles.css">
+  <script type="module" src="/js/app.js"></script>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-play" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-linejoin="round" stroke-width="2.4"><path d="M8 5.5v13L18.5 12z"/></symbol>
+  <symbol id="i-pause" viewBox="0 0 24 24" fill="currentColor"><rect x="5.5" y="4" width="5" height="16" rx="1.6"/><rect x="13.5" y="4" width="5" height="16" rx="1.6"/></symbol>
+  <symbol id="i-next" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-linejoin="round" stroke-width="1.8"><path d="M3.5 6.8v10.4l7.5-5.2zM13 6.8v10.4l7.5-5.2z"/></symbol>
+  <symbol id="i-prev" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-linejoin="round" stroke-width="1.8"><path d="M20.5 6.8v10.4L13 12zM11 6.8v10.4L3.5 12z"/></symbol>
+  <symbol id="i-shuffle" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7h2.5c1.7 0 3.2.9 4 2.3l3 5.4c.8 1.4 2.3 2.3 4 2.3H21M3 17h2.5c1.7 0 3.2-.9 4-2.3M21 7h-4.5c-1.7 0-3.2.9-4 2.3M18 4l3 3-3 3M18 14l3 3-3 3"/></symbol>
+  <symbol id="i-repeat" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M17 2.5 20.5 6 17 9.5M3.5 11.5V10a4 4 0 0 1 4-4h13M7 21.5 3.5 18 7 14.5M20.5 12.5V14a4 4 0 0 1-4 4h-13"/></symbol>
+  <symbol id="i-heart" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path style="fill:var(--heart-fill,none)" d="M12 20.3 4.3 12.7a5 5 0 0 1 7.1-7.1l.6.6.6-.6a5 5 0 0 1 7.1 7.1z"/></symbol>
+  <symbol id="i-external" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6M20 4l-9 9M18 14v4a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4"/></symbol>
+  <symbol id="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M20 14.2A8.3 8.3 0 0 1 9.8 4 8.3 8.3 0 1 0 20 14.2z"/></symbol>
+  <symbol id="i-gear" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h8.8M17.2 7H20M4 17h2.8M11.2 17H20"/><circle cx="15" cy="7" r="2.2"/><circle cx="9" cy="17" r="2.2"/></symbol>
+  <symbol id="i-volume" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9.5v5h3.5l4.5 4v-13l-4.5 4zM15.5 9a4 4 0 0 1 0 6M18 6.5a8 8 0 0 1 0 11"/></symbol>
+  <symbol id="i-muted" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9.5v5h3.5l4.5 4v-13l-4.5 4zM16 9.5l5 5M21 9.5l-5 5"/></symbol>
+  <symbol id="i-now" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10v4M8 6.5v11M12 3.5v17M16 7.5v9M20 10.5v3"/></symbol>
+  <symbol id="i-queue" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16M4 11h16M4 16h8"/><path fill="currentColor" d="m16 14.5 4.5 2.8-4.5 2.8z"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m20 20-4.7-4.7"/></symbol>
+  <symbol id="i-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></symbol>
+  <symbol id="i-download" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11M7 10.5l5 5 5-5M5 19.5h14"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></symbol>
+</svg>
+
+<div class="app" id="app" data-mode="cover" data-tab="now">
+  <div class="glow" aria-hidden="true"></div>
+  <div class="glow" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <div class="topbar-side">
+      <span class="brand only-desktop"><img src="/icons/icon.svg" alt="" width="32" height="32">WaveTube</span>
+      <button class="pill-btn" id="sleepBtn" type="button" aria-label="Таймер сна" title="Таймер сна">
+        <svg><use href="#i-moon"/></svg><span id="sleepLeft" hidden></span>
+      </button>
+    </div>
+    <div class="topbar-center">
+      <div class="segmented" id="modeSwitch" role="group" aria-label="Режим показа">
+        <button type="button" data-mode="cover" aria-pressed="true">Обложка</button>
+        <button type="button" data-mode="video" aria-pressed="false">Видео</button>
+      </div>
+      <div class="topbar-title" id="topTitle" hidden></div>
+    </div>
+    <div class="topbar-side">
+      <button class="pill-btn install-btn" id="installBtn" type="button" aria-label="Установить приложение" title="Установить приложение" hidden>
+        <svg><use href="#i-download"/></svg><span>Установить</span>
+      </button>
+      <button class="pill-btn" id="settingsBtn" type="button" aria-label="Настройки" title="Настройки">
+        <svg><use href="#i-gear"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main class="views">
+
+    <!-- Сейчас -->
+    <section class="view view-now" id="view-now" aria-label="Сейчас играет">
+      <div class="stage-area">
+        <div class="stage" id="stage">
+          <div class="yt"><div id="ytPlayer"></div></div>
+
+          <button class="cover" id="coverBtn" type="button" aria-label="Воспроизвести">
+            <svg class="cover-empty"><use href="#i-now"/></svg>
+            <img id="cover" alt="" hidden>
+            <span class="live-badge" id="coverLive" hidden>Прямой эфир</span>
+            <span class="eq" id="coverEq" aria-hidden="true"></span>
+          </button>
+
+          <div class="stage-error" id="stageError" role="alert" hidden>
+            <p class="stage-error-title" id="errTitle"></p>
+            <p id="errText"></p>
+            <a class="btn btn-light" id="errOpen" target="_blank" rel="noopener">Открыть на YouTube</a>
+            <button class="btn btn-ghost" id="errAction" type="button"></button>
+          </div>
+        </div>
+      </div>
+
+      <div class="info">
+        <div class="info-text">
+          <h1 id="title">WaveTube</h1>
+          <p id="channel"></p>
+        </div>
+        <a class="icon-btn" id="openYt" target="_blank" rel="noopener" aria-label="Открыть на YouTube"><svg><use href="#i-external"/></svg></a>
+        <button class="icon-btn heart" id="favBtn" type="button" aria-label="В избранное" aria-pressed="false"><svg><use href="#i-heart"/></svg></button>
+      </div>
+
+      <div class="progress" id="progress">
+        <div class="slider" id="seekSlider"><input type="range" id="seek" min="0" max="1000" value="0" aria-label="Перемотка"></div>
+        <div class="times"><span id="timeNow">0:00</span><span id="timeTotal">–:––</span></div>
+        <div class="live-line"><span>Прямой эфир</span></div>
+      </div>
+
+      <div class="controls">
+        <button class="icon-btn toggle" id="shuffleBtn" type="button" aria-label="Перемешать" aria-pressed="false" title="Перемешать (S)" aria-keyshortcuts="S"><svg><use href="#i-shuffle"/></svg></button>
+        <button class="icon-btn skip" id="prevBtn" type="button" aria-label="Предыдущий трек" title="Предыдущий трек (Shift + ←)" aria-keyshortcuts="Shift+ArrowLeft P"><svg><use href="#i-prev"/></svg></button>
+        <button class="play" id="playBtn" type="button" aria-label="Воспроизвести" title="Воспроизвести / пауза (Пробел)" aria-keyshortcuts="Space K">
+          <svg class="ic-play"><use href="#i-play"/></svg><svg class="ic-pause"><use href="#i-pause"/></svg>
+        </button>
+        <button class="icon-btn skip" id="nextBtn" type="button" aria-label="Следующий трек" title="Следующий трек (Shift + →)" aria-keyshortcuts="Shift+ArrowRight N"><svg><use href="#i-next"/></svg></button>
+        <button class="icon-btn toggle" id="repeatBtn" type="button" aria-label="Повтор выключен" title="Повтор (R)" aria-keyshortcuts="R"><svg><use href="#i-repeat"/></svg><span class="one" id="repeatOne" hidden>1</span></button>
+      </div>
+
+      <div class="volume">
+        <button class="icon-btn" id="muteBtn" type="button" aria-label="Выключить звук" aria-pressed="false" title="Звук (M)" aria-keyshortcuts="M"><svg><use id="muteIcon" href="#i-volume"/></svg></button>
+        <div class="slider" id="volSlider"><input type="range" id="vol" min="0" max="100" value="80" aria-label="Громкость"></div>
+        <p class="volume-note" id="volNote" hidden>Громкость — боковыми кнопками iPhone</p>
+      </div>
+
+      <button class="upnext" id="upNext" type="button"><span>Далее</span><b id="upNextTitle"></b></button>
+    </section>
+
+    <!-- Очередь -->
+    <section class="view view-list" id="view-queue" aria-label="Очередь">
+      <div class="filters" id="filters" role="group" aria-label="Фильтр очереди">
+        <button type="button" data-filter="all" aria-pressed="true">Все</button>
+        <button type="button" data-filter="fav" aria-pressed="false">Избранное</button>
+        <button type="button" data-filter="live" aria-pressed="false">Прямой эфир</button>
+      </div>
+      <ul class="rows" id="queueList"></ul>
+      <div class="empty" id="queueEmpty" hidden>
+        <p class="empty-title" id="emptyTitle"></p>
+        <p id="emptyText"></p>
+        <button class="btn btn-light" id="emptyAdd" type="button">Добавить с YouTube</button>
+      </div>
+      <button class="text-btn" id="restoreBtn" type="button">Вернуть стартовые треки</button>
+    </section>
+
+    <!-- YouTube -->
+    <section class="view view-list" id="view-youtube" aria-label="YouTube">
+      <form class="card" id="addForm" novalidate>
+        <h2>Добавить по ссылке</h2>
+        <input class="field" id="addUrl" type="text" inputmode="url" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="Ссылка на видео или ID" aria-label="Ссылка на видео YouTube или ID" aria-describedby="addMsg">
+        <div class="manual" id="manual" hidden>
+          <input class="field" id="manualTitle" type="text" autocomplete="off" placeholder="Название" aria-label="Название трека">
+          <input class="field" id="manualChannel" type="text" autocomplete="off" placeholder="Канал или исполнитель" aria-label="Канал или исполнитель">
+        </div>
+        <p class="msg" id="addMsg" role="status">Подходят обычные ссылки, youtu.be, live и shorts.</p>
+        <div class="btn-row">
+          <button class="btn btn-light" type="submit" value="play">Включить</button>
+          <button class="btn btn-glass" type="submit" value="add">В очередь</button>
+        </div>
+      </form>
+
+      <form class="card" id="searchForm" role="search">
+        <h2>Поиск</h2>
+        <input class="field" id="searchInput" type="search" enterkeyhint="search" autocomplete="off" placeholder="Исполнитель, трек или микс" aria-label="Поисковый запрос">
+        <p class="msg" id="searchMsg" role="status"></p>
+        <div class="btn-row">
+          <button class="btn btn-light" id="searchBtn" type="submit">Найти</button>
+          <button class="btn btn-glass" id="keyBtn" type="button">API-ключ</button>
+        </div>
+        <ul class="rows" id="searchList"></ul>
+      </form>
+    </section>
+  </main>
+
+  <div class="mini" id="mini">
+    <button class="mini-main" id="miniOpen" type="button" aria-label="Открыть плеер">
+      <img id="miniThumb" alt="" width="40" height="40">
+      <span class="mini-text"><b id="miniTitle"></b><i id="miniChannel"></i></span>
+    </button>
+    <button class="icon-btn" id="miniPlay" type="button" aria-label="Воспроизвести">
+      <svg class="ic-play"><use href="#i-play"/></svg><svg class="ic-pause"><use href="#i-pause"/></svg>
+    </button>
+    <button class="icon-btn" id="miniNext" type="button" aria-label="Следующий трек"><svg><use href="#i-next"/></svg></button>
+  </div>
+
+  <div class="toast" id="toast" role="status"><span id="toastText"></span><button id="toastAction" type="button" hidden></button></div>
+
+  <nav class="tabbar" id="tabbar" aria-label="Разделы">
+    <button type="button" data-tab="now" aria-current="page"><svg><use href="#i-now"/></svg>Сейчас</button>
+    <button type="button" data-tab="queue"><svg><use href="#i-queue"/></svg>Очередь</button>
+    <button type="button" data-tab="youtube"><svg><use href="#i-search"/></svg>YouTube</button>
+  </nav>
+</div>
+
+<dialog class="sheet" id="sleepSheet" aria-labelledby="sleepH">
+  <div class="sheet-head"><h2 id="sleepH">Таймер сна</h2><button class="icon-btn" type="button" data-close autofocus aria-label="Закрыть"><svg><use href="#i-close"/></svg></button></div>
+  <p class="msg" id="sleepMsg">Музыка встанет на паузу через выбранное время.</p>
+  <div class="sleep-grid" id="sleepOptions">
+    <button type="button" data-min="15"><b>15</b>минут</button>
+    <button type="button" data-min="30"><b>30</b>минут</button>
+    <button type="button" data-min="60"><b>60</b>минут</button>
+  </div>
+  <button class="btn btn-glass" id="sleepOff" type="button" hidden>Выключить таймер</button>
+</dialog>
+
+<dialog class="sheet" id="settingsSheet" aria-labelledby="setH">
+  <div class="sheet-head"><h2 id="setH">Настройки</h2><button class="icon-btn" type="button" data-close autofocus aria-label="Закрыть"><svg><use href="#i-close"/></svg></button></div>
+
+  <form id="keyForm">
+    <h3>Ключ YouTube Data API v3</h3>
+    <p class="msg">Нужен только для поиска внутри плеера. Хранится в этом браузере и передаётся только в Google при поиске.</p>
+    <input class="field secret" id="keyInput" type="text" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="AIza…" aria-label="API-ключ YouTube">
+    <p class="msg">В Google Cloud ограничьте ключ сайтом <span class="origin" id="origin"></span>, чтобы им не мог воспользоваться никто другой.</p>
+    <div class="btn-row">
+      <button class="btn btn-light" type="submit">Сохранить ключ</button>
+      <button class="btn btn-glass" id="keyClear" type="button" hidden>Удалить ключ</button>
+    </div>
+  </form>
+
+  <div class="only-desktop">
+    <h3>Горячие клавиши</h3>
+    <dl class="keys">
+      <div><dt><kbd>Пробел</kbd> <kbd>K</kbd></dt><dd>Воспроизвести / пауза</dd></div>
+      <div><dt><kbd>Shift</kbd> + <kbd>←</kbd> <kbd>→</kbd></dt><dd>Предыдущий / следующий трек</dd></div>
+      <div><dt><kbd>←</kbd> <kbd>→</kbd></dt><dd>Перемотка на 10 секунд</dd></div>
+      <div><dt><kbd>↑</kbd> <kbd>↓</kbd></dt><dd>Громкость</dd></div>
+      <div><dt><kbd>M</kbd></dt><dd>Выключить звук</dd></div>
+      <div><dt><kbd>L</kbd></dt><dd>В избранное</dd></div>
+      <div><dt><kbd>S</kbd> <kbd>R</kbd></dt><dd>Перемешать, повтор</dd></div>
+      <div><dt><kbd>/</kbd></dt><dd>Поиск</dd></div>
+    </dl>
+  </div>
+
+  <div class="install only-desktop">
+    <h3>Установить на компьютер</h3>
+    <ol>
+      <li>Откройте эту страницу в Chrome или Edge.</li>
+      <li>Нажмите значок установки в адресной строке или кнопку «Установить» вверху.</li>
+      <li>WaveTube откроется в отдельном окне и появится в меню «Пуск» или Dock.</li>
+    </ol>
+  </div>
+
+  <div class="install only-mobile">
+    <h3>Установить на iPhone</h3>
+    <ol>
+      <li>Откройте эту страницу в Safari.</li>
+      <li>Нажмите «Поделиться», затем «На экран “Домой”».</li>
+      <li>Запускайте WaveTube с иконки, как обычное приложение.</li>
+    </ol>
+  </div>
+
+  <div class="only-mobile">
+    <h3>Музыка и блокировка экрана</h3>
+    <p class="msg">YouTube останавливает встроенное видео, когда iPhone заблокирован или открыто другое приложение. Держите WaveTube на экране, чтобы музыка не прерывалась.</p>
+  </div>
+
+  <div class="only-desktop">
+    <h3>Фоновое воспроизведение</h3>
+    <p class="msg">Музыка играет, даже если окно свёрнуто. Не закрывайте вкладку: браузер может приостановить её только при нехватке памяти.</p>
+  </div>
+</dialog>
+
+<template id="rowTpl">
+  <li class="row">
+    <button class="row-main" type="button" data-act="play">
+      <span class="thumb"><img alt="" loading="lazy" width="96" height="54"><span class="eq eq-small" aria-hidden="true"><i></i><i></i><i></i><i></i></span></span>
+      <span class="row-text"><b></b><span class="row-sub"><em class="tag-live" hidden>Эфир</em><i></i></span></span>
+    </button>
+    <button class="icon-btn row-a" type="button"><svg><use/></svg></button>
+    <button class="icon-btn row-b" type="button"><svg><use/></svg></button>
+  </li>
+</template>
+
+<noscript><p style="padding:2rem;color:#fff">Для работы плеера включите JavaScript.</p></noscript>
+</body>
+</html>
